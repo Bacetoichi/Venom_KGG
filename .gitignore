@@ -10,3 +10,12 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+
+# Visual Studio and generated build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.ipch
+*.VC.db
